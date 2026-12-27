@@ -1,8 +1,0 @@
-build/
-CMakeLists.txt
-translator.h
-test_main.cpp
-test_vector.cpp
-test_stack.cpp
-test_queue.cpp
-test_translator.cpp
